@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After you have a web address, replace YOUR-DOMAIN and remove the # from the next line
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml
